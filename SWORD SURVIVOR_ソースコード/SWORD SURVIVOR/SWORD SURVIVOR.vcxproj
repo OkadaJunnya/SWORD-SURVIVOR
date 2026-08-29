@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{92b1ff00-06fa-4f32-a0b8-2b3b177690af}</ProjectGuid>
+    <RootNamespace>Project3</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>SWORD SURVIVOR</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>DxLib&amp;Effekseer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>DxLib&amp;Effekseer</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>DxLib&amp;Effekseer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>DxLib&amp;Effekseer</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>DxLib&amp;Effekseer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>DxLib&amp;Effekseer</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>DxLib&amp;Effekseer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>DxLib&amp;Effekseer</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Scripts\Buff\ModifierBuff.cpp" />
+    <ClCompile Include="Scripts\Buff\OnHitHealBuff.cpp" />
+    <ClCompile Include="Scripts\Choice\AddBuffEffect.cpp" />
+    <ClCompile Include="Scripts\Choice\ChoiceBuffDatas.cpp" />
+    <ClCompile Include="Scripts\Choice\ChoiceBuffGenerator.cpp" />
+    <ClCompile Include="Scripts\Choice\ChoiceBuffUIFactory.cpp" />
+    <ClCompile Include="Scripts\Component\AnimComponent.cpp" />
+    <ClCompile Include="Scripts\Camera\Camera.cpp" />
+    <ClCompile Include="Scripts\Component\RigidbodyComponent.cpp" />
+    <ClCompile Include="Scripts\Component\ShadowComponent.cpp" />
+    <ClCompile Include="Scripts\CoreType\Ray.cpp" />
+    <ClCompile Include="Scripts\CoreType\Time.cpp" />
+    <ClCompile Include="Scripts\Enemy\EnemyAttack.cpp" />
+    <ClCompile Include="Scripts\Enemy\EnemyFactory.cpp" />
+    <ClCompile Include="Scripts\Enemy\EnemyRangedAttack.cpp" />
+    <ClCompile Include="Scripts\Enemy\EnemySpawner.cpp" />
+    <ClCompile Include="Scripts\Enemy\Enemy_Mutant.cpp" />
+    <ClCompile Include="Scripts\Input\InputMap.cpp" />
+    <ClCompile Include="Scripts\Input\InputState.cpp" />
+    <ClCompile Include="Scripts\Manager\BuffManager.cpp" />
+    <ClCompile Include="Scripts\Manager\CollisionManager.cpp" />
+    <ClCompile Include="Scripts\Enemy\EnemyTargetSensor.cpp" />
+    <ClCompile Include="Scripts\Enemy\Enemy_Golem.cpp" />
+    <ClCompile Include="Scripts\Component\OBBComponent.cpp" />
+    <ClCompile Include="Scripts\CoreType\FpsControll.cpp" />
+    <ClCompile Include="Scripts\GameMain\Game.cpp" />
+    <ClCompile Include="Scripts\CoreType\GameObject.cpp" />
+    <ClCompile Include="Scripts\GameMain\Main.cpp" />
+    <ClCompile Include="Scripts\Component\MoveComponent.cpp" />
+    <ClCompile Include="Scripts\Manager\EffectManager.cpp" />
+    <ClCompile Include="Scripts\Manager\EnemyManager.cpp" />
+    <ClCompile Include="Scripts\Manager\InputManager.cpp" />
+    <ClCompile Include="Scripts\Manager\SceneManager.cpp" />
+    <ClCompile Include="Scripts\Manager\SoundManager.cpp" />
+    <ClCompile Include="Scripts\Manager\StageManager.cpp" />
+    <ClCompile Include="Scripts\Manager\UIManager.cpp" />
+    <ClCompile Include="Scripts\Manager\WaveManager.cpp" />
+    <ClCompile Include="Scripts\Player\Player.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerAttack.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerAttack_Sword.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerState_Attack.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerState_Damaged.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerState_Dead.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerState_Dodge.cpp" />
+    <ClCompile Include="Scripts\Player\PlayerState_Move.cpp" />
+    <ClCompile Include="Scripts\Component\RendererComponent.cpp" />
+    <ClCompile Include="Scripts\Manager\ResorceManager.cpp" />
+    <ClCompile Include="Scripts\Scene\Scene_Clear.cpp" />
+    <ClCompile Include="Scripts\Scene\Scene_Game.cpp" />
+    <ClCompile Include="Scripts\Scene\Scene_GameOver.cpp" />
+    <ClCompile Include="Scripts\Scene\Scene_Test.cpp" />
+    <ClCompile Include="Scripts\Scene\Scene_Title.cpp" />
+    <ClCompile Include="Scripts\Stage\StageChangeCircle.cpp" />
+    <ClCompile Include="Scripts\Stage\StageObject.cpp" />
+    <ClCompile Include="Scripts\Stage\Stage_BossEnemy.cpp" />
+    <ClCompile Include="Scripts\Stage\Stage_NormalEnemy.cpp" />
+    <ClCompile Include="Scripts\System\PhysicsSystem.cpp" />
+    <ClCompile Include="Scripts\UI\UI_Canvas.cpp" />
+    <ClCompile Include="Scripts\UI\ImageRenderer.cpp" />
+    <ClCompile Include="Scripts\UI\UI_Button.cpp" />
+    <ClCompile Include="Scripts\UI\CenterTextRenderer.cpp" />
+    <ClCompile Include="Scripts\UI\ImageButtonRenderer.cpp" />
+    <ClCompile Include="Scripts\UI\TextRenderer.cpp" />
+    <ClCompile Include="Scripts\System\UIEventSystem.cpp" />
+    <ClCompile Include="Scripts\UI\UI_Image.cpp" />
+    <ClCompile Include="Scripts\UI\UI_Slider.cpp" />
+    <ClCompile Include="Scripts\UI\UI_Text.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Scripts\Buff\BuffBase.h" />
+    <ClInclude Include="Scripts\Buff\ModifierBuff.h" />
+    <ClInclude Include="Scripts\Buff\OnHitHealBuff.h" />
+    <ClInclude Include="Scripts\Choice\AddBuffEffect.h" />
+    <ClInclude Include="Scripts\Choice\ChoiceBuffDatas.h" />
+    <ClInclude Include="Scripts\Choice\ChoiceBuffUIFactory.h" />
+    <ClInclude Include="Scripts\Choice\ChoiceData.h" />
+    <ClInclude Include="Scripts\Choice\ChoiceBuffGenerator.h" />
+    <ClInclude Include="Scripts\Choice\IChoiceEffect.h" />
+    <ClInclude Include="Scripts\Component\AnimComponent.h" />
+    <ClInclude Include="Scripts\Component\AttackComponent.h" />
+    <ClInclude Include="Scripts\Camera\Camera.h" />
+    <ClInclude Include="Scripts\Component\RigidbodyComponent.h" />
+    <ClInclude Include="Scripts\Component\ShadowComponent.h" />
+    <ClInclude Include="Scripts\CoreType\ColliderTag.h" />
+    <ClInclude Include="Scripts\CoreType\EffectObject.h" />
+    <ClInclude Include="Scripts\CoreType\EmptyObject.h" />
+    <ClInclude Include="Scripts\CoreType\Ray.h" />
+    <ClInclude Include="Scripts\CoreType\Time.h" />
+    <ClInclude Include="Scripts\Enemy\EnemyFactory.h" />
+    <ClInclude Include="Scripts\Enemy\EnemyRangedAttack.h" />
+    <ClInclude Include="Scripts\Enemy\Enemy_Mutant.h" />
+    <ClInclude Include="Scripts\Enemy\EnemySpawner.h" />
+    <ClInclude Include="Scripts\GameMain\GameContext.h" />
+    <ClInclude Include="Scripts\Input\ActionData.h" />
+    <ClInclude Include="Scripts\Input\Binding.h" />
+    <ClInclude Include="Scripts\Input\InputMap.h" />
+    <ClInclude Include="Scripts\Input\InputState.h" />
+    <ClInclude Include="Scripts\Manager\BuffManager.h" />
+    <ClInclude Include="Scripts\Manager\CollisionManager.h" />
+    <ClInclude Include="Scripts\Component\HPComponent.h" />
+    <ClInclude Include="Scripts\Enemy\Enemy.h" />
+    <ClInclude Include="Scripts\Enemy\EnemyAttack.h" />
+    <ClInclude Include="Scripts\Enemy\EnemyTargetSensor.h" />
+    <ClInclude Include="Scripts\Enemy\Enemy_Golem.h" />
+    <ClInclude Include="Scripts\Component\OBBComponent.h" />
+    <ClInclude Include="Scripts\Component\Component.h" />
+    <ClInclude Include="Scripts\CoreType\FpsControll.h" />
+    <ClInclude Include="Scripts\GameMain\Game.h" />
+    <ClInclude Include="Scripts\CoreType\GameObject.h" />
+    <ClInclude Include="Scripts\Component\MoveComponent.h" />
+    <ClInclude Include="Scripts\Manager\EffectManager.h" />
+    <ClInclude Include="Scripts\Manager\EnemyManager.h" />
+    <ClInclude Include="Scripts\Manager\GameStateManager.h" />
+    <ClInclude Include="Scripts\Manager\InputManager.h" />
+    <ClInclude Include="Scripts\Manager\SceneManager.h" />
+    <ClInclude Include="Scripts\Manager\SoundManager.h" />
+    <ClInclude Include="Scripts\Manager\StageManager.h" />
+    <ClInclude Include="Scripts\Manager\UIManager.h" />
+    <ClInclude Include="Scripts\Manager\WaveManager.h" />
+    <ClInclude Include="Scripts\Player\Player.h" />
+    <ClInclude Include="Scripts\Player\PlayerAttack.h" />
+    <ClInclude Include="Scripts\Player\PlayerState.h" />
+    <ClInclude Include="Scripts\Player\PlayerState_Attack.h" />
+    <ClInclude Include="Scripts\Player\PlayerState_Damaged.h" />
+    <ClInclude Include="Scripts\Player\PlayerState_Dead.h" />
+    <ClInclude Include="Scripts\Player\PlayerState_Dodge.h" />
+    <ClInclude Include="Scripts\Player\PlayerState_Move.h" />
+    <ClInclude Include="Scripts\Player\PlayerAttack_Sword.h" />
+    <ClInclude Include="Scripts\CoreType\Quaternion.h" />
+    <ClInclude Include="Scripts\Component\RendererComponent.h" />
+    <ClInclude Include="Scripts\Manager\ResorceManager.h" />
+    <ClInclude Include="Scripts\CoreType\Transform.h" />
+    <ClInclude Include="Scripts\Player\PlayerStatus.h" />
+    <ClInclude Include="Scripts\Player\StatusCalculator.h" />
+    <ClInclude Include="Scripts\Scene\Scene_Clear.h" />
+    <ClInclude Include="Scripts\Scene\Scene_Game.h" />
+    <ClInclude Include="Scripts\Scene\Scene.h" />
+    <ClInclude Include="Scripts\Scene\Scene_GameOver.h" />
+    <ClInclude Include="Scripts\Scene\Scene_Test.h" />
+    <ClInclude Include="Scripts\Scene\Scene_Title.h" />
+    <ClInclude Include="Scripts\Stage\Stage.h" />
+    <ClInclude Include="Scripts\Stage\StageChangeCircle.h" />
+    <ClInclude Include="Scripts\Stage\StageObject.h" />
+    <ClInclude Include="Scripts\Stage\Stage_BossEnemy.h" />
+    <ClInclude Include="Scripts\Stage\Stage_NormalEnemy.h" />
+    <ClInclude Include="Scripts\System\PhysicsSystem.h" />
+    <ClInclude Include="Scripts\UI\Color.h" />
+    <ClInclude Include="Scripts\UI\UI_Canvas.h" />
+    <ClInclude Include="Scripts\UI\IImageRenderer.h" />
+    <ClInclude Include="Scripts\UI\ImageRenderer.h" />
+    <ClInclude Include="Scripts\UI\UI_Button.h" />
+    <ClInclude Include="Scripts\UI\CenterTextRenderer.h" />
+    <ClInclude Include="Scripts\UI\ImageButtonRenderer.h" />
+    <ClInclude Include="Scripts\UI\ITextRenderer.h" />
+    <ClInclude Include="Scripts\UI\UI_Image.h" />
+    <ClInclude Include="Scripts\UI\UI_Slider.h" />
+    <ClInclude Include="Scripts\UI\UI_Text.h" />
+    <ClInclude Include="Scripts\UI\TextRenderer.h" />
+    <ClInclude Include="Scripts\UI\UIElement.h" />
+    <ClInclude Include="Scripts\UI\UIEvent.h" />
+    <ClInclude Include="Scripts\System\UIEventSystem.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
